@@ -33,9 +33,17 @@ function initNavigation() {
 
 function initAnimations() {
     if (typeof gsap !== 'undefined') {
-        gsap.from('.navbar', { duration: 1, y: -100, opacity: 0, ease: 'power3.out' });
-        gsap.from('.hero-content', { duration: 1, y: 50, opacity: 0, delay: 0.5, ease: 'power3.out' });
-        gsap.from('.section-title', { duration: 1, x: -50, opacity: 0, scrollTrigger: '.section-title' });
+        gsap.from('.navbar', { duration: 1.2, y: -100, opacity: 0, ease: 'power4.out' });
+        gsap.from('.hero-content', { duration: 1.2, y: 30, opacity: 0, delay: 0.5, ease: 'power4.out' });
+        gsap.from('.section-title', {
+            duration: 1,
+            x: -30,
+            opacity: 0,
+            scrollTrigger: {
+                trigger: '.section-title',
+                start: 'top 80%'
+            }
+        });
     }
 }
 

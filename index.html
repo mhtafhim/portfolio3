@@ -1,5 +1,6 @@
 <!DOCTYPE html>
 <html lang="en">
+
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
@@ -8,8 +9,11 @@
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <link
+        href="https://fonts.googleapis.com/css2?family=Fira+Code:wght@300;400;500;600&family=Poppins:wght@300;400;500;600;700&display=swap"
+        rel="stylesheet">
 </head>
+
 <body>
     <nav class="navbar">
         <div class="container nav-container">
@@ -33,14 +37,16 @@
                 <h1 id="name">Loading...</h1>
                 <h3 id="title" style="color: var(--text-secondary); margin-bottom: 1.5rem;">Loading...</h3>
                 <p id="intro" style="max-width: 600px; font-size: 1.1rem; margin-bottom: 2rem;">Loading...</p>
-                
+
                 <div class="social-links" id="social-links">
                     <!-- Social links will be injected here -->
                 </div>
-                
+
                 <div style="margin-top: 3rem;">
                     <a href="projects.html" class="btn">View Work</a>
-                    <a href="about.html" class="btn" style="background-color: transparent; border: 1px solid var(--accent-color); margin-left: 1rem;">About Me</a>
+                    <a href="about.html" class="btn"
+                        style="background-color: transparent; border: 1px solid var(--accent-color); margin-left: 1rem;">About
+                        Me</a>
                 </div>
             </div>
         </section>
@@ -57,7 +63,7 @@
                 document.getElementById('name').textContent = info.name;
                 document.getElementById('title').textContent = info.title;
                 document.getElementById('intro').textContent = info.intro;
-                
+
                 const socialContainer = document.getElementById('social-links');
                 info.links.forEach(link => {
                     const a = document.createElement('a');
@@ -71,4 +77,5 @@
         });
     </script>
 </body>
+
 </html>
